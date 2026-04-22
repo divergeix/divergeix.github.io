@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DivergeIX — AI tools for sales, research, and email</title>
+<meta name="description" content="DivergeIX builds AI-powered Chrome extensions for outbound sales, email triage, and website intelligence.">
+<link rel="canonical" href="https://divergeix.github.io/">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.container { max-width: 1080px; margin: 0 auto; padding: 40px 20px; }
+
+header { text-align: center; padding: 60px 0 50px; }
+.logo { display: inline-flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+.logo svg { width: 64px; height: 64px; }
+.logo-text { font-size: 36px; font-weight: 900; letter-spacing: -0.02em; }
+.logo-text span { color: #22c55e; }
+
+h1 { font-size: 44px; font-weight: 800; margin-bottom: 14px; letter-spacing: -0.02em; max-width: 720px; margin-left: auto; margin-right: auto; }
+.subtitle { font-size: 18px; color: #475569; max-width: 560px; margin: 0 auto; }
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  margin: 50px 0;
+}
+
+.product {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+.product:hover { border-color: #4F46E5; box-shadow: 0 6px 24px rgba(79,70,229,0.12); transform: translateY(-2px); }
+
+.product-badge {
+  display: inline-block;
+  align-self: flex-start;
+  background: #eef2ff;
+  color: #4338ca;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+.product-badge.new { background: #dcfce7; color: #166534; }
+
+.product h3 { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+.product p { font-size: 14px; color: #64748b; margin-bottom: 16px; flex: 1; }
+.product .cta { color: #4F46E5; font-size: 14px; font-weight: 600; }
+
+.section {
+  margin-top: 60px;
+  padding: 40px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+}
+.section h2 { font-size: 24px; font-weight: 800; margin-bottom: 16px; }
+.section p { font-size: 15px; color: #475569; margin-bottom: 12px; }
+
+.compliance { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.compliance-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #f1f5f9; padding: 6px 14px; border-radius: 20px;
+  font-size: 12px; font-weight: 600; color: #334155;
+}
+
+footer {
+  margin-top: 60px; padding: 40px 0 20px;
+  text-align: center; border-top: 1px solid #e2e8f0;
+  color: #94a3b8; font-size: 13px;
+}
+footer a { color: #4F46E5; text-decoration: none; margin: 0 10px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="55,10 80,24 80,52 55,66 30,52 30,24" fill="#1e40af" opacity="0.95"/>
+        <polygon points="45,34 70,48 70,76 45,90 20,76 20,48" fill="#22c55e" opacity="0.9"/>
+        <text x="42" y="72" font-family="Arial" font-size="36" font-weight="900" fill="white" text-anchor="middle">D</text>
+      </svg>
+      <div class="logo-text">Diverge<span>IX</span></div>
+    </div>
+    <h1>AI-powered tools for sales, research, and productivity.</h1>
+    <p class="subtitle">We build Chrome extensions that help professionals turn everyday browsing into actionable intelligence.</p>
+  </header>
+
+  <div class="products">
+    <a class="product" href="https://divergeix.github.io/pitchbox-website/">
+      <span class="product-badge new">New</span>
+      <h3>PitchBox</h3>
+      <p>Turn any company website into personalized cold outreach in one click. Tech-stack detection, buying signals, and role-aware outreach angles for SDRs, founders, agencies, and recruiters.</p>
+      <span class="cta">View PitchBox →</span>
+    </a>
+
+    <a class="product" href="https://divergeix.github.io/email-analyzer/">
+      <span class="product-badge">Live</span>
+      <h3>Email Analyzer</h3>
+      <p>AI-powered Gmail extension. Summarise long threads, draft replies in your tone, extract tasks, and clear your inbox faster.</p>
+      <span class="cta">View Email Analyzer →</span>
+    </a>
+  </div>
+
+  <div class="section">
+    <h2>Built with trust and compliance at the core</h2>
+    <p>All DivergeIX products are privacy-first by design. Your data stays on your device where possible. Account and payment data live in encrypted storage in India, with strict access controls and no third-party tracking.</p>
+    <div class="compliance">
+      <span class="compliance-chip">🔐 SSL 256-bit</span>
+      <span class="compliance-chip">🛡 GDPR compliant</span>
+      <span class="compliance-chip">🇮🇳 DPDP Act 2023</span>
+      <span class="compliance-chip">🏦 PCI-DSS payments</span>
+      <span class="compliance-chip">☁️ ISO 27001 infra</span>
+      <span class="compliance-chip">✓ Chrome Web Store verified</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>About DivergeIX</h2>
+    <p>DivergeIX Worldwide Private Limited is a software company headquartered in India, building AI-powered productivity tools for professionals in sales, marketing, and knowledge work.</p>
+    <p>We're a small, focused team shipping products we use ourselves. Have feedback or a feature request? Email <a href="mailto:hello@divergeix.com" style="color:#4F46E5;">hello@divergeix.com</a> — we read everything.</p>
+  </div>
+
+  <footer>
+    <div>
+      <a href="mailto:support@divergeix.com">Support</a>·
+      <a href="mailto:privacy@divergeix.com">Privacy</a>·
+      <a href="https://divergeix.github.io/pitchbox-website/">PitchBox</a>·
+      <a href="https://divergeix.github.io/email-analyzer/">Email Analyzer</a>
+    </div>
+    <div style="margin-top: 14px;">© 2026 DivergeIX Worldwide Private Limited. All rights reserved.</div>
+  </footer>
+</div>
+</body>
+</html>
